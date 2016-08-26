@@ -23,4 +23,4 @@
 2.若x等于b的根节点的数据域之值，则查找成功；否则：
 3.若x小于b的根节点的数据域之值，则搜索左子树；否则：
 4.查找右子树。
-![](Blog_Xiaofei/7cc829d3gw1f62xl45leug20ci0aitbs.gif)
+![](../7cc829d3gw1f62xl45leug20ci0aitbs.gif)
