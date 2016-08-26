@@ -40,4 +40,4 @@
 
 图4 ↓：BST 转成有序数组
 
-http://ww2.sinaimg.cn/mw690/7cc829d3gw1f62xlemwv0g209w0b4ar0.gif
+![](http://ww2.sinaimg.cn/mw690/7cc829d3gw1f62xlemwv0g209w0b4ar0.gif)
