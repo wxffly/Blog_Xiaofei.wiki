@@ -24,3 +24,20 @@
 3.若x小于b的根节点的数据域之值，则搜索左子树；否则：
 4.查找右子树。
 ![](../7cc829d3gw1f62xl45leug20ci0aitbs.gif)
+
+图2 ↓ ：从有序数组构造一个二叉查找树
+![](http://ww4.sinaimg.cn/large/7cc829d3gw1f62xl543k4g20b4074k0k.gif)
+
+图3 ↓：往 BST 中插入元素
+
+向一个二叉搜索树b中插入一个节点s的算法，过程为：
+1.若b是空树，则将s所指结点作为根节点插入，否则：
+2.若s->data等于b的根节点的数据域之值，则返回，否则：
+3.若s->data小于b的根节点的数据域之值，则把s所指节点插入到左子树中，否则：
+4.把s所指节点插入到右子树中。（新插入节点总是叶子节点）
+
+![](http://ww2.sinaimg.cn/large/7cc829d3gw1f62xl5pbqbg20b4073jv8.gif)
+
+图4 ↓：BST 转成有序数组
+
+http://ww2.sinaimg.cn/mw690/7cc829d3gw1f62xlemwv0g209w0b4ar0.gif
